@@ -1,6 +1,6 @@
 ---
 title: Pwllheli
 url: /pwllheli/
-latitude: 52.89
-longitude: -4.403
+latitude: 52.902
+longitude: -4.331
 ---

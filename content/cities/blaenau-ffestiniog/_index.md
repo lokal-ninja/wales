@@ -1,6 +1,6 @@
 ---
 title: Blaenau Ffestiniog
 url: /blaenau-ffestiniog/
-latitude: 52.995
-longitude: -3.938
+latitude: 52.869
+longitude: -3.909
 ---

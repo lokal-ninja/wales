@@ -1,6 +1,6 @@
 ---
 title: Deeside
 url: /deeside/
-latitude: 53.206
-longitude: -3.024
+latitude: 53.209
+longitude: -3.02
 ---

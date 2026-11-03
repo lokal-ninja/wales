@@ -1,6 +1,6 @@
 ---
-title: St Davids
+title: St David's
 url: /st-davids/
-latitude: 51.881
-longitude: -5.266
+latitude: 51.883
+longitude: -5.264
 ---
