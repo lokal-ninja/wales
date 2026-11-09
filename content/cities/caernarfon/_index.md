@@ -1,6 +1,6 @@
 ---
 title: Caernarfon
 url: /caernarfon/
-latitude: 53.12
-longitude: -4.127
+latitude: 53.134
+longitude: -4.271
 ---

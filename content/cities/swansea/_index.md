@@ -1,6 +1,6 @@
 ---
 title: Swansea
 url: /swansea/
-latitude: 51.659
-longitude: -3.909
+latitude: 51.583
+longitude: -4.042
 ---
