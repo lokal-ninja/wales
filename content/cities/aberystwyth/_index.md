@@ -1,6 +1,6 @@
 ---
 title: Aberystwyth
 url: /aberystwyth/
-latitude: 52.401
-longitude: -4.073
+latitude: 52.414
+longitude: -4.087
 ---

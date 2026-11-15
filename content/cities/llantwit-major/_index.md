@@ -1,6 +1,6 @@
 ---
 title: Llantwit Major
 url: /llantwit-major/
-latitude: 51.408
-longitude: -3.484
+latitude: 51.409
+longitude: -3.483
 ---

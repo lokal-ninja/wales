@@ -1,6 +1,6 @@
 ---
 title: Pontyclun
 url: /pontyclun/
-latitude: 51.538
-longitude: -3.383
+latitude: 51.522
+longitude: -3.393
 ---

@@ -1,5 +1,5 @@
 ---
-title: scurlage
+title: Scurlage
 url: /scurlage/
 latitude: 51.565
 longitude: -4.219

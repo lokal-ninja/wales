@@ -1,6 +1,6 @@
 ---
 title: Cowbridge
 url: /cowbridge/
-latitude: 51.461
-longitude: -3.447
+latitude: 51.462
+longitude: -3.449
 ---
