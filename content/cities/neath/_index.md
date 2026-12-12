@@ -1,6 +1,6 @@
 ---
 title: Neath
 url: /neath/
-latitude: 51.615
-longitude: -3.805
+latitude: 51.679
+longitude: -3.769
 ---

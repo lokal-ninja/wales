@@ -1,6 +1,6 @@
 ---
 title: Port Talbot
 url: /port-talbot/
-latitude: 51.596
-longitude: -3.783
+latitude: 51.586
+longitude: -3.772
 ---
