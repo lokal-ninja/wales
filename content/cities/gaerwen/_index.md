@@ -1,6 +1,6 @@
 ---
 title: Gaerwen
 url: /gaerwen/
-latitude: 53.222
-longitude: -4.277
+latitude: 53.224
+longitude: -4.245
 ---

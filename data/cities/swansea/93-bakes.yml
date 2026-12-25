@@ -7,5 +7,5 @@ city: Swansea
 street: Stanley Street
 housenumber: "72"
 phone: ""
-opening_hours: ""
+opening_hours: Mo,Su off; Tu-Fr 08:45-14:00; Sa 08:45-12:00
 website: ""
